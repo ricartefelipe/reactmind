@@ -15,7 +15,6 @@ test-results/
 playwright-report/
 blob-report/
 
-
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
@@ -26,7 +25,3 @@ blob-report/
 *.njsproj
 *.sln
 *.sw?
-.cursor/
-.superpowers/
-AGENTS.md
-PROMPT-EVOLUCAO.md
